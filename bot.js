@@ -163,7 +163,7 @@ async function cleanupInactiveWebhookChannels() {
 //  LISTAS DE BRAINROTS (SECRET Y OG) - Completas
 // ============================================================
 const BRAINROTS_SECRET = [
-           '1x1x1x1', '25', '67', 'Abyssaloco', 'Agarrini la Palini', 'Antonio',
+            '1x1x1x1', '25', '67', 'Abyssaloco', 'Agarrini la Palini', 'Antonio',
             'Aquarino', 'Arcadopus', 'Arcadragon', 'Bacuru and Egguru', 'Bananito',
             'Baskito', 'Bearito Cabinito', 'Berryno', 'Bisonte Giuppitere',
             'Blackhole Goat', 'Boatito Auratito', 'Bombardiro Vaccariro', 'Boppin Bunny',
@@ -235,14 +235,17 @@ const BRAINROTS_SECRET = [
             'Bufalino Boomberino', 'Esok Goala', 'Los Tangcitos', 'Los Tictacs', 'Los Admins', 'Moby Bros', 'Var Var Var',
             'Noodle Noodle Poodle', 'Grabatron', 'Cangurato Gelato', 'Rubiko and Kubiko', 'Toro Españolo', 'Chicleteira Champeona',
             'Examen Bros', 'Pizza and Ranch', 'Los Secret Combinasionas','Gelatina Volatina','Conetto Morsetto','Pogo Pogo Penguin',
-            'Peschito Machito', 'Honey Honey Bear', 'Scorpino Coasterino', 'Quenn Bee', 'Smore Serat', 'Yetimactic', 'La Breakfast Combinasion',
+            'Peschito Machito', 'Honey Honey Bear', 'Scorpino Coasterino', 'Queen Bee', 'Smore Serat', 'Yetimactic', 'La Breakfast Combinasion',
             'Bumbatron', 'Candini Fluffini', 'Polaroidini', 'La Fuse Machine', 'Burrito Bat', 'Tacoturbo Tacorito', 'Nachorilla', 'Sammyni Truckini',
-            'Orchidox', 'Pop Pop Petalini', 'Motorino Bumbuni','Motorino Bumbuni','Pelican Pachetto','Deputy Leopard', 'Chicli Chicla', 
-            'Panda Popanda', 'La Craft Machine','Gold and Diamond', 'Los Dragons', 'Zebrino Pianino', 'Hydra Serpent','Ranito Pepito', 'Ski Ski Skunki', 
-            'Capibaro Celestino', 'Pin Pin Pengu','Rexino Ramino', 'Rockarino Rockara', 'Qamar Camelamp', 'Marino Submarino','Lavamanta', 'Lionello Casarello', 'Draculino', 
-            'Los Treaters', 'Fangaro Lupino', 'Oni Oni Panda', 'Sammyni Spookyni', 'Phoenix','Candi Corni', 'Grim Cheese', 'Zombie Bowl', 'Bananito Skelito', 'bat-in-the-Box', 'Boo Boo Rocket', 
-            'Flying Dutchman', 'Dragon Skeletonini','Chicken Zombie', 'Tosto Dino', 'Cobra Gelato', 'Skelly and Coffy', 'Medusini and Demonini', 'Arca Bros', 'Co Co Co Sahur', 'Skooter Skelly', 'Money Money Cat',
-            'Fang Fang Draculang', 'Pum Pum Pum', 'Spooky Spooky Sahur', 'Spooketti Tualetti','Puppetmaster', 'Scorpi Inferni', 'Jacko Jakat', 'Spooky Kart', 'Scarino Crowino'
+            'Orchidox', 'Pop Pop Petalini','Motorino Bumbuni', 'Gattino Hydrantino', 'Puffino Builderino','Syrup Samurai', 'Motorino Bumbino',
+            'Rosatops Triceratino', 'Sir Mangus', 'Gub', 'Pelican Pachetto','Deputy Leopard', 'Chicli Chicla', 'Panda Popanda', 'La Craft Machine',
+            'Gold and Diamond', 'Los Dragons', 'Zebrino Pianino', 'Hydra Serpent',
+            'Ranito Pepito', 'Ski Ski Skunki', 'Capibaro Celestino', 'Pin Pin Pengu',
+            'Rexino Ramino', 'Rockarino Rockara', 'Qamar Camelamp', 'Marino Submarino',
+            'Lavamanta', 'Lionello Casarello', 'Draculino', 'Los Treaters', 'Fangaro Lupino', 'Oni Oni Panda', 'Sammyni Spookyni', 'Phoenix', 'Candi Corni', 'Grim Cheese', 'Zombie Bowl', 'Bananito Skelito', 'bat-in-the-Box', 
+            'Boo Boo Rocket', 'Flying Dutchman', 'Dragon Skeletonini', 'Chicken Zombie', 'Tosto Dino', 'Cobra Gelato', 'Skelly and Coffy', 'Medusini and Demonini', 'Arca Bros', 'Co Co Co Sahur', 'Skooter Skelly', 'Money Money Cat',
+            'Fang Fang Draculang', 'Pum Pum Pum', 'Spooky Spooky Sahur', 'Spooketti Tualetti', 'Puppetmaster', 'Scorpi Inferni', 'Jacko Jakat', 'Spooky Kart', 'Scarino Crowino', 'Balloon Baboon', 'Bling Luming', 'Spinny Hammy', 'Fang Fang Draculang', 
+            'Jolly Jolly Sahur', 'Noobini Santanini', 'Spinny Bros', 'Tang Bros', 'Nacho Bros', 'Tic Bros', 'Scorpi Bros', 'Machine Bros', 'Sammyni Bros', 'Cabin Bros', 'Scary Bros'
 ];
 
 const BRAINROTS_OG = [
