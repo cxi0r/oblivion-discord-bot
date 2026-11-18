@@ -259,16 +259,17 @@ const BRAINROTS_OG = [
 const SKIN_ITEMS = [
         'Rose', 'Gingerbread', 'Halloween', 'Christmas', 'Bunny Basket',
         'Summer', 'Pot of Gold', 'Taco', 'Octo', 'Valentines',
-        'Easter', 'Lucky', 'Aquatic', 'Tralalero'
+        'Easter', 'Lucky', 'Aquatic', 'Tralalero', 'Bee Emperor','Honey Bee','Reaper'
 ];
 
 const GEAR_ITEMS = [
-    "Santa's Sleigh", "Cupid's Wings", "Witch's Broom", "Waverider",
-    "Yin Yang Slap", "Cursed Slap", "Cyber Slap", "Divine Slap",
-    "Bloodmoon Slap", "Radioactive Slap", "Rainbow Slap",
-    "Rainbow Hammer", "Bloodmoon Hammer", "Radioactive Airstrike",
-    "Yin Yang Lamp", "Demon's Head", "Lava Slap", "Lava Blaster",
-    "Alien Slap", "Blackhole Bomb", "Candy Sentry","Phantom Slap", "Candy Slap", "Crystal Hammer"
+        "Santa's Sleigh", "Cupid's Wings", "Witch's Broom", "Waverider",
+        "Yin Yang Slap", "Cursed Slap", "Cyber Slap", "Divine Slap",
+        "Bloodmoon Slap", "Radioactive Slap", "Rainbow Slap",
+        "Rainbow Hammer", "Bloodmoon Hammer", "Radioactive Airstrike",
+        "Yin Yang Lamp", "Demon's Head", "Lava Slap", "Lava Blaster",
+        "Alien Slap", "Blackhole Bomb", "Candy Sentry", "Phantom Slap",
+        "Flying Bee", "Crystal Slap", "Candy Slap", "Crystal Hammer","Skeleton Dragon"
 ];
 
 // ============================================================
