@@ -246,7 +246,7 @@ const BRAINROTS_SECRET = [
             'Boo Boo Rocket', 'Flying Dutchman', 'Dragon Skeletonini', 'Chicken Zombie', 'Tosto Dino', 'Cobra Gelato', 'Skelly and Coffy', 'Medusini and Demonini', 'Arca Bros', 'Co Co Co Sahur', 'Skooter Skelly', 'Money Money Cat',
             'Fang Fang Draculang', 'Pum Pum Pum', 'Spooky Spooky Sahur', 'Spooketti Tualetti', 'Puppetmaster', 'Scorpi Inferni', 'Jacko Jakat', 'Spooky Kart', 'Scarino Crowino', 'Balloon Baboon', 'Bling Luming', 'Spinny Hammy', 'Fang Fang Draculang', 
             'Jolly Jolly Sahur','Spinny Bros', 'Tang Bros', 'Nacho Bros', 'Tic Bros', 'Scorpi Bros', 'Machine Bros', 'Sammyni Bros', 'Cabin Bros', 'Scary Bros', 'Papafrito', 'Kitsune', 'Ball Bros', 'Timmy Bros', 'Puffin Muffin', 'Bird Bros',
-            'Los Keymen', 'Keyman', 'Torrtuginni Festivini', 'Gingee and Tree', 'Tang Tang Krampulang', 'X-Mas Spirit', 'Jolly Moby', 'Krampus'
+            'Los Keymen', 'Keyman', 'Torrtuginni Festivini', 'Gingee and Tree', 'Tang Tang Krampulang', 'X-Mas Spirit', 'Jolly Moby', 'Krampus', 'Dragon Frostini', 'Rudo Frigo', 'Globatron','Elf-in-the-Box', 'Dino Gingerino', 'Tris di Dolcini', 'Agarrini la Coalini'
 ];
 
 const BRAINROTS_OG = [
