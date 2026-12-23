@@ -261,7 +261,8 @@ const BRAINROTS_OG = [
 const SKIN_ITEMS = [
         'Rose', 'Gingerbread', 'Halloween', 'Christmas', 'Bunny Basket',
         'Summer', 'Pot of Gold', 'Taco', 'Octo', 'Valentines',
-        'Easter', 'Lucky', 'Aquatic', 'Tralalero', 'Bee Emperor','Honey Bee','Reaper'
+        'Easter', 'Lucky', 'Aquatic', 'Tralalero', 'Bee Emperor','Honey Bee','Reaper',
+        'Turkey', 'Haunted'
 ];
 
 const GEAR_ITEMS = [
