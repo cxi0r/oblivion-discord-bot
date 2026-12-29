@@ -247,7 +247,8 @@ const BRAINROTS_SECRET = [
             'Fang Fang Draculang', 'Pum Pum Pum', 'Spooky Spooky Sahur', 'Spooketti Tualetti', 'Puppetmaster', 'Scorpi Inferni', 'Jacko Jakat', 'Spooky Kart', 'Scarino Crowino', 'Balloon Baboon', 'Bling Luming', 'Spinny Hammy', 'Fang Fang Draculang', 
             'Jolly Jolly Sahur','Spinny Bros', 'Tang Bros', 'Nacho Bros', 'Tic Bros', 'Scorpi Bros', 'Machine Bros', 'Sammyni Bros', 'Cabin Bros', 'Scary Bros', 'Papafrito', 'Kitsune', 'Ball Bros', 'Timmy Bros', 'Puffin Muffin', 'Bird Bros',
             'Los Keymen', 'Keyman', 'Torrtuginni Festivini', 'Gingee and Tree', 'Tang Tang Krampulang', 'X-Mas Spirit', 'Jolly Moby', 'Krampus', 'Dragon Frostini', 'Rudo Frigo', 'Globatron','Elf-in-the-Box', 'Dino Gingerino', 'Tris di Dolcini', 'Agarrini la Coalini', 
-            'Jack and Karen', 'Snowfanto Elefanto', 'Rock and Kevin', 'Santa Jockey', 'Renito Cabinito', 'Jolletti Tualetti', 'Festivora', 'Nutcracko Turbo Express', 'La Ginger Grande', 'Sammyni Santanini', 'La Yummy Combination'
+            'Jack and Karen', 'Snowfanto Elefanto', 'Rock and Kevin', 'Santa Jockey', 'Renito Cabinito', 'Jolletti Tualetti', 'Festivora', 'Nutcracko Turbo Express', 'La Ginger Grande', 'Sammyni Santanini', 'La Yummy Combinasion','Bravestone and Mouse', 'Chill Chili',
+            'Coco and Mallo', 'Hydra Reindeer', 'Jolly Narwhal', 'Narwhal Bros', 'Plant Bros', 'Professor and Ruby', 'Rudoledon', 'Santatron'
 ];
 
 const BRAINROTS_OG = [
